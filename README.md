@@ -26,5 +26,6 @@ Resume Analyzer is a web-based application that analyzes resumes uploaded in PDF
 - Does not currently use advanced ML-based embeddings
 - Designed as a functional prototype
 
-## Getting Started
-1. Install dependencies using:
+
+## Notes
+This project focuses on building a complete resume analysis pipeline and can be extended with advanced NLP or ML techniques.
