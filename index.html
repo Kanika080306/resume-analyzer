@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Smart Resume Analyzer</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <h2>Smart Resume Analyzer</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+      <input type="file" name="resume_pdf" accept=".pdf" /><br />
+
+      <textarea
+        name="resume"
+        rows="7"
+        placeholder="Or paste resume text"
+      ></textarea>
+
+      <textarea
+        name="job"
+        rows="7"
+        placeholder="Paste Job Description"
+        required
+      ></textarea>
+
+      <button type="submit">Analyze</button>
+    </form>
+
+    {% if text_score %}
+    <div class="result">
+      <p><strong>Text Similarity:</strong> {{ text_score }}%</p>
+      <p><strong>Skill Match:</strong> {{ skill_score }}%</p>
+
+      <p>
+        <strong>Matched Skills:</strong><br />
+        {% for skill in matched %}
+        <span class="match">{{ skill }}</span>, {% endfor %}
+      </p>
+
+      <p>
+        <strong>Missing Skills:</strong><br />
+        {% for skill in missing %}
+        <span class="miss">{{ skill }}</span>, {% endfor %}
+      </p>
+      <p><strong>Overall Match Score:</strong> {{ overall_score }}%</p>
+
+      <p><strong>Recommendation:</strong> {{ recommendation }}</p>
+    </div>
+    {% endif %}
+  </body>
+</html>

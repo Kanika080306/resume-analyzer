@@ -1,0 +1,109 @@
+/* Reset + base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #f8fafc);
+  margin: 0;
+  padding: 40px;
+  color: #2c3e50;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Form container */
+form {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Text areas */
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+/* File input */
+input[type="file"] {
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+/* Button */
+button {
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #3498db, #2c80c9);
+  color: #ffffff;
+  border: none;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(52, 152, 219, 0.35);
+}
+
+/* Result card */
+.result {
+  margin-top: 30px;
+  padding: 22px 25px;
+  background: #ffffff;
+  border-radius: 10px;
+  max-width: 900px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Scores */
+.result p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Skill tags */
+.match {
+  display: inline-block;
+  background: #eafaf1;
+  color: #1e8449;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: 4px 6px 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.miss {
+  display: inline-block;
+  background: #fdecea;
+  color: #c0392b;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin: 4px 6px 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
